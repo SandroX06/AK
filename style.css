@@ -1,0 +1,183 @@
+body {
+    background-color: #3a3636;
+}
+
+p {
+    color: white;
+}
+
+h2 {
+    color: white;
+}
+
+h3 {
+    color: white;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+header h1 {
+    font-size: 50px;
+    color: blue;
+    transition: color 2.5s ease;
+    animation: heartBeat;
+    animation-duration: 2s;
+}
+
+header h1:hover {
+    color: red;
+
+}
+
+nav a {
+    font-size: 36px;
+    text-decoration: none;
+    color: red;
+    transition: color 0.5s ease-out;
+
+}
+
+nav a:hover {
+    color: blue;
+
+}
+
+
+nav {
+    display: flex;
+    width: 30%;
+    justify-content: space-between;
+}
+
+main {
+    padding: 15px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section {
+    text-align: center;
+}
+
+section.hero {
+    text-align: start;
+}
+
+section.hero {
+    background: black url(https://georgerrmartin.com/wp-content/uploads/2020/05/GRRM_WOIF_zoombg-endpaper-1.jpg) no-repeat fixed center;
+    width: 100%;
+    height: 500px;
+    padding: 15px 20px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    font-family: Verdana;
+    font-weight: 900;
+    -webkit-text-stroke: 1px #000000;
+
+}
+
+.hero p {
+    display: inline-block;
+    width: 50%;
+    font-size: 24px;
+    font-family: Verdana;
+    font-weight: 300;
+    -webkit-text-stroke: 2px #000000;
+
+    -webkit-text-fill-color: transparent;
+}
+
+
+footer {
+    display: flex;
+    padding: 20px 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer h3 {
+    font-size: 33px;
+    font-family: Verdana;
+    font-weight: 600;
+}
+
+.cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    z-index: 9999;
+}
+
+.cookie-banner button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #d4af37;
+    color: black;
+    font-weight: bold;
+}
+
+.cookie-banner.hidden {
+    display: none;
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.burger span {
+    width: 28px;
+    height: 3px;
+    background: white;
+    transition: 0.3s;
+}
+
+@media (max-width: 1024px) {
+
+    .burger {
+        display: flex;
+    }
+
+    nav {
+        position: absolute;
+        top: 80px;
+        right: 0;
+        width: 220px;
+        background: #222;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+
+        transform: translateX(100%);
+        transition: .3s;
+    }
+
+    nav.active {
+        transform: translateX(0);
+    }
+}
